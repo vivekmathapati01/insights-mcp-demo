@@ -1,0 +1,58 @@
+[
+  {
+    "segment_id": "seg_1",
+    "segment_name": "Young Professionals",
+    "age_group": "25-34",
+    "income_bracket": "60k-100k",
+    "avg_balance": 12500,
+    "preferred_channels": ["instagram", "email"],
+    "lifetime_value_score": 78,
+    "banking_products": ["checking", "savings", "credit_card"],
+    "digital_engagement": 0.85,
+    "location": "urban",
+    "financial_goals": ["home_buying", "emergency_fund"],
+    "risk_tolerance": "moderate"
+  },
+  {
+    "segment_id": "seg_2",
+    "segment_name": "High-Income Professionals",
+    "age_group": "45-60",
+    "income_bracket": "100k+",
+    "avg_balance": 48000,
+    "preferred_channels": ["email", "search"],
+    "lifetime_value_score": 92,
+    "banking_products": ["checking", "savings", "investment", "mortgage"],
+    "digital_engagement": 0.65,
+    "location": "suburban",
+    "financial_goals": ["retirement", "investment_growth", "tax_optimization"],
+    "risk_tolerance": "conservative"
+  },
+  {
+    "segment_id": "seg_3",
+    "segment_name": "Digital Natives",
+    "age_group": "18-24",
+    "income_bracket": "30k-60k",
+    "avg_balance": 3200,
+    "preferred_channels": ["instagram", "youtube", "tiktok"],
+    "lifetime_value_score": 65,
+    "banking_products": ["checking", "savings"],
+    "digital_engagement": 0.95,
+    "location": "mixed",
+    "financial_goals": ["debt_management", "building_credit"],
+    "risk_tolerance": "aggressive"
+  },
+  {
+    "segment_id": "seg_4",
+    "segment_name": "Retirees",
+    "age_group": "60+",
+    "income_bracket": "60k-100k",
+    "avg_balance": 85000,
+    "preferred_channels": ["email", "direct_mail", "phone"],
+    "lifetime_value_score": 88,
+    "banking_products": ["checking", "savings", "cd", "investment"],
+    "digital_engagement": 0.35,
+    "location": "suburban",
+    "financial_goals": ["income_preservation", "legacy_planning"],
+    "risk_tolerance": "very_conservative"
+  }
+]
